@@ -7,7 +7,6 @@
 2602:fad4:19:73bc:f4c9:1d66:f2c9:5826
 2602:fad4:1a:61a3:2fcf:ca53:4560:7df2
 2602:fad4:1e:f03c:87d:ce7a:dc88:ccf6
-2602:fad4:1f:a3b0:f5b3:300d:f360:8b51
 2602:fad4:20:6c49:9b0a:bd95:cf1e:20e9
 2602:fad4:23:a1e7:b876:7ed2:6aec:cf3d
 2602:fad4:25:4bb4:b1db:c101:5241:63bb
