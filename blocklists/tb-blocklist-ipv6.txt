@@ -8,7 +8,6 @@
 2602:fad4:19:b0ba:25e6:98a6:c038:573
 2602:fad4:1a:87bb:5068:309c:8715:9df
 2602:fad4:1b:e3a:4e9b:a0fc:bf5d:bae8
-2602:fad4:1b:1734:e7c5:7dcb:c8e5:ace0
 2602:fad4:1b:6861:e67:a8d2:bb35:71f5
 2602:fad4:1b:c0a6:de89:cc0c:3676:b6e
 2602:fad4:1d:4de7:48bc:e999:8ac4:834f
