@@ -7,6 +7,7 @@
 2602:fad4:29:b9fe:9968:daa6:a9e2:e639
 2a0a:7e03:fdbb:c2db:4bf8:8a76:4a95:f6ab
 2a0c:fa41:c36d:e37d:7c49:a24d:aa86:a418
+2a0c:fa47:ad21:c2de:def3:ccb3:b388:aa36
 2a0d:4b41:9453:6676:1380:ca8:107e:779e
 2a0d:4b42:8ba3:9e01:b605:23ab:bfd7:a81d
 2a0d:4b42:e0e7:6c8f:c06:5628:6068:75fe
