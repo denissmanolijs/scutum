@@ -15,6 +15,7 @@
 2a0c:fa41:8921:97e4:2b1a:55da:73aa:f64
 2a0c:fa41:c36d:e37d:7c49:a24d:aa86:a418
 2a0c:fa43:bafd:8a7d:ea58:aa1f:66f5:b358
+2a0c:fa45:5b68:7835:adcd:429:ca9a:3537
 2a0c:fa46:e471:7c8f:a4cd:bbaa:7258:fcdf
 2a0c:fa47:ad21:c2de:def3:ccb3:b388:aa36
 2a0d:4b40:ab39:abf7:daf3:4845:8d9f:fb55
